@@ -1,0 +1,1 @@
+This repo contains small TensorFlow project. It focuses on CV - trying residual networks. Experiments are in DL_final.ipynb. Optuna was used for training models. The models were "deployed" by very simple pipeline.
